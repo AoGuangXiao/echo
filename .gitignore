@@ -1,4 +1,5 @@
 application-local.yml
+temp-repos
 
 target/
 !.mvn/wrapper/maven-wrapper.jar
