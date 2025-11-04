@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: echo
+  profiles:
+    active: local
+
+webhook:
+  secret: your-webhook-secret
+
+server:
+  port: 8123
+  servlet:
+    context-path: /
+
+git:
+  temp-dir: ./temp-repos
+  timeout: 30000
+
+logging:
+  level:
+    com.echo: INFO
+    org.eclipse.jgit: WARN
+  pattern:
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
